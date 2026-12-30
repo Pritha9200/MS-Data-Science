@@ -1,0 +1,5 @@
+﻿Metric,Value
+Mean 4-fold grouped accuracy,1.0
+Mean 4-fold grouped macro F1,1.0
+Minimum fold accuracy,1.0
+Maximum fold accuracy,1.0

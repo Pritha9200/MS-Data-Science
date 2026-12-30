@@ -1,0 +1,7 @@
+﻿Check,Result,Status
+Input records,2400.0,PASS
+Unique Feedback_ID,2400.0,PASS
+Exact duplicate rows,0.0,PASS
+Missing values (all columns),0.0,PASS
+Rating-to-reference-sentiment agreement,1.0,REVIEW - deterministic label relationship
+Unique customers,1114.0,PASS

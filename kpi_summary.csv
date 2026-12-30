@@ -1,0 +1,11 @@
+﻿KPI,Value,Unit
+Feedback records,2400.0,records
+Unique customers,1114.0,customers
+Negative feedback rate,0.24041666666666667,rate
+Positive feedback rate,0.5708333333333333,rate
+Neutral feedback rate,0.18875,rate
+Average rating,3.48125,out of 5
+Average CSAT,3.461916666666666,out of 5
+Average resolution time,11.256208333333333,hours
+Repeat purchase flag rate,0.5745833333333333,record-level rate
+Negative-feedback-associated revenue proxy,3703115.01,INR summed across negative feedback records

@@ -1,0 +1,16 @@
+﻿Field,Non_Missing,Missing,Distinct_Values
+Feedback_ID,2400,0,2400
+Customer_ID,2400,0,1114
+Region,2400,0,5
+Channel,2400,0,4
+Product_Category,2400,0,5
+Issue_Category,2400,0,8
+Rating,2400,0,5
+Feedback_Text,2400,0,1590
+Reference_Sentiment,2400,0,3
+Customer_Revenue_INR,2400,0,2397
+Order_Count,2400,0,12
+Repeat_Purchase_Flag,2400,0,2
+Resolution_Time_Hours,2400,0,268
+CSAT_Score,2400,0,41
+Feedback_Source,2400,0,5
