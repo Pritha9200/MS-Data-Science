@@ -65,7 +65,7 @@ The input workbook must contain a `Customer Voice` sheet with the 15 expected co
 - The text-only sentiment model reaches 100% accuracy in all four customer-grouped folds. Treat this as a dataset-specific result only: labels are exactly derived from ratings and the comments are highly templated.
 - K-Means K=2 was selected for interpretability. Its silhouette score is 0.1947; K=6 is marginally higher at 0.1948. This tiny difference does not establish a strong cluster structure. The verified K=2 result contains 773 lower-risk and 341 higher-risk customer profiles.
 
-## 5. Critical limitations (do not remove from submission)
+## 5. Critical limitations 
 - The dataset has no date/timestamp field, so monthly, quarterly or year-over-year trends cannot be calculated.
 - The competitor workbook contains only a data dictionary and metric guidance, not competitor observations. Numerical competitor benchmarking is not possible from the supplied files.
 - Customer_Revenue_INR and Order_Count vary across records for the same Customer_ID. Treat them as record-associated until their true business grain is defined.
@@ -75,10 +75,5 @@ The input workbook must contain a `Customer Voice` sheet with the 15 expected co
 - K-Means cluster separation is modest and the clusters are exploratory. They are not churn predictions.
 - The data is observational; associations do not prove causation.
 
-## 6. Before submission
-1. Fill in your name, enrolment number, batch and submission date in the report/workbook where required.
-2. Open the Python package and run the script in your own environment. Keep the run evidence/screenshots requested by your institution.
-3. Check all institution-specific formatting, citation, declaration and LMS upload rules.
-4. Be prepared to explain the feature choices, model validation, limitations and business recommendations during review/viva.
 
-The workbook/report are prepared as a detailed academic working draft. Confirm any institution-specific requirements and ensure the submitted work reflects your own understanding and verification.
+
