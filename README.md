@@ -3,10 +3,6 @@
 ## Project title
 **AI-Powered Customer Voice Intelligence and Business Decision Platform**
 
-Client identity: InsightRetail India (anonymised academic case study)  
-Project ID: MSDS-MAJOR-CVI-001  
-Program: Master of Science in Data Science
-
 This is a reproducible working project package built from the four supplied source files. It includes the completed six-sheet analysis template, a 19-page written report answering all 36 project workbook questions, original source files, the Python pipeline, exported evidence tables, model artifacts and figures.
 
 ## 1. Package contents
